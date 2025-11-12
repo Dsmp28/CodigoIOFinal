@@ -1,0 +1,76 @@
+{
+    "activities": [
+      {
+        "activity_id": "a",
+        "duration": 20,
+        "predecessors": [],
+        "optimistic": 18,
+        "most_likely": 20,
+        "pessimistic": 22
+      },
+      {
+        "activity_id": "b",
+        "duration": 10,
+        "predecessors": ["a"],
+        "optimistic": 8,
+        "most_likely": 10,
+        "pessimistic": 14
+      },
+      {
+        "activity_id": "c",
+        "duration": 8,
+        "predecessors": ["b"],
+        "optimistic": 5,
+        "most_likely": 8,
+        "pessimistic": 9
+      },
+      {
+        "activity_id": "d",
+        "duration": 11,
+        "predecessors": ["a"],
+        "optimistic": 10,
+        "most_likely": 11,
+        "pessimistic": 12
+      },
+      {
+        "activity_id": "e",
+        "duration": 7,
+        "predecessors": ["c", "d"],
+        "optimistic": 7,
+        "most_likely": 7,
+        "pessimistic": 7
+      },
+      {
+        "activity_id": "f",
+        "duration": 6,
+        "predecessors": ["e"],
+        "optimistic": 4,
+        "most_likely": 6,
+        "pessimistic": 7
+      },
+      {
+        "activity_id": "g",
+        "duration": 12,
+        "predecessors": ["d"],
+        "optimistic": 10,
+        "most_likely": 12,
+        "pessimistic": 14
+      },
+      {
+        "activity_id": "h",
+        "duration": 13,
+        "predecessors": ["e"],
+        "optimistic": 12,
+        "most_likely": 13,
+        "pessimistic": 15
+      },
+      {
+        "activity_id": "i",
+        "duration": 5,
+        "predecessors": ["g", "h"],
+        "optimistic": 5,
+        "most_likely": 5,
+        "pessimistic": 5
+      }
+    ]
+  }

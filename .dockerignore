@@ -1,0 +1,14 @@
+.venv
+__pycache__/
+.pytest_cache/
+outputs/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.git
+.gitignore
+.idea
+.vscode
+
+
